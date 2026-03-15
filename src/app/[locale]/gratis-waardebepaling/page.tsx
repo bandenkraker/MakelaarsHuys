@@ -19,8 +19,9 @@ export default function WaardebepalingPage({ params: { locale } }: { params: { l
   
   return (
     <>
-      <section className="relative min-h-[60vh] flex items-center justify-center bg-gradient-to-br from-accent via-accent/95 to-accent/90 pt-24">
-        <div className="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxyZWN0IHg9IjIwIiB5PSIyMCIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBzdHJva2U9IiMwQTI1NDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=')]"></div>
+      <section className="relative min-h-[60vh] flex items-center justify-center pt-24">
+        <div className="absolute inset-0 bg-cover bg-center" style={{backgroundImage: "url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1920&q=80')"}}></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-accent/90 via-accent/85 to-accent/80"></div>
         
         <div className="container mx-auto px-4 relative z-10 text-center">
           <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight text-primary">

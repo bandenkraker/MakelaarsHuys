@@ -34,8 +34,9 @@ export default function ContactPage({ params: { locale } }: { params: { locale: 
   
   return (
     <>
-      <section className="relative min-h-[60vh] flex items-center justify-center bg-gradient-to-br from-primary via-primary/95 to-primary/90 text-white pt-24">
-        <div className="absolute inset-0 opacity-5 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwIiBoZWlnaHQ9IjEwMCIgdmlld0JveD0iMCAwIDEwMCAxMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIj48cG9seWdvbiBwb2ludHM9IjUwIDIwIDgwIDUwIDUwIDgwIDIwIDUwIiBzdHJva2U9IiNGRkYiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=')]"></div>
+      <section className="relative min-h-[60vh] flex items-center justify-center text-white pt-24">
+        <div className="absolute inset-0 bg-cover bg-center" style={{backgroundImage: "url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80')"}}></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-primary/85 to-primary/80"></div>
         
         <div className="container mx-auto px-4 relative z-10 text-center">
           <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">

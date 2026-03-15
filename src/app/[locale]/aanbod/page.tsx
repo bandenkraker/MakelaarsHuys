@@ -19,8 +19,9 @@ export default function AanbodPage({ params: { locale } }: { params: { locale: s
   
   return (
     <>
-      <section className="relative min-h-[60vh] flex items-center justify-center bg-gradient-to-br from-primary/95 via-primary to-primary/90 text-white pt-24">
-        <div className="absolute inset-0 opacity-5 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iODAiIGhlaWdodD0iODAiIHZpZXdCb3g9IjAgMCA4MCA4MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxwYXRoIGQ9Ik00MCAxMGwyMCAyMC0yMCAyMC0yMC0yMHoiIHN0cm9rZT0iI0ZGRiIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjwvc3ZnPg==')]"></div>
+      <section className="relative min-h-[60vh] flex items-center justify-center text-white pt-24">
+        <div className="absolute inset-0 bg-cover bg-center" style={{backgroundImage: "url('https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=1920&q=80')"}}></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/90 via-primary/85 to-primary/80"></div>
         
         <div className="container mx-auto px-4 relative z-10 text-center">
           <h1 className="text-5xl md:text-6xl font-bold mb-6 leading-tight">
