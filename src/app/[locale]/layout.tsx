@@ -7,6 +7,8 @@ import Footer from '@/components/navigation/Footer';
 import CookieBanner from '@/components/ui/CookieBanner';
 import PhoneWidget from '@/components/ui/PhoneWidget';
 
+export const dynamic = 'force-dynamic';
+
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
